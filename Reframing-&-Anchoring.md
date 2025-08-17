@@ -39,3 +39,7 @@
 # 7) Put it all together (micro-playbook)
 
 1. **Spot mode** (witness vs plan). 2) **Anchor** (trigger your cue). 3) **Reframe** (“What else could be true?”). 4) **Pick one next step** that fits your values. 5) **Journal one line** after. &#x20;
+
+---
+
+[Reframing & Anchoring.pptx](https://github.com/user-attachments/files/21821464/Reframing.Anchoring.pptx)
