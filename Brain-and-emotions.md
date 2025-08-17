@@ -61,3 +61,7 @@ Alpha/theta help patient listening and creativity; beta helps conversation but t
 5. **Reframe later** (turn guilt into learning, anger into problem-solving).&#x20;
 
 > Final takeaway: negative feelings are **information**, positive feelings are **fuel**—master both to respond (not react) and your child will learn to do the same.&#x20;
+
+---
+
+[Brain and emotions.pptx](https://github.com/user-attachments/files/21821467/Brain.and.emotions.pptx)
